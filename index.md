@@ -1,12 +1,12 @@
 ---
 layout: default
 title: Due Something
-description: Pokes to Remind — For Tasks You Can't Forget
+description: Planner with Persistent Alerts - Until It’s Done
 ---
 
 # Privacy Policy
 
-**Last Updated: November 12, 2026**
+**Last Updated: December 16, 2026**
 
 Due Something is designed to operate using Apple's system services without requiring an account or collecting your personal information on servers operated by Due Something. This Privacy Policy explains how information is handled when you use the Due Something app on supported Apple platforms.
 
@@ -17,6 +17,10 @@ Due Something does not require you to create an account and does not collect, tr
 ### Reminders Data
 
 Due Something requests access to your Reminders data to provide the app's functionality. Your reminders, lists, and related information are accessed through Apple's Reminders framework and are read from and written to the Reminders database associated with your device and Apple account.
+
+A new task you minimize before saving (on iPhone and iPad) is kept on your device, with anything you've attached to it, until you save or discard it, so it is still there after you close the app. Minimized tasks are not synced and are never sent to the developer.
+
+For lists you mark as Shared List, Due Something keeps a copy on your device of each task's title, notes, due date, priority, and whether it's completed, so it can tell you when someone adds, changes, completes, or deletes a task. This copy is not synced and is never sent to the developer.
 
 ### Calendar
 
@@ -89,6 +93,8 @@ watchOS does not allow apps to change reminders directly, so completing, snoozin
 Your reminders and lists sync through Apple's Reminders service. In addition, Due Something uses Apple's iCloud (CloudKit) to keep the app's own data the same on all devices signed in to your Apple account. This data is stored in the private iCloud database that belongs to your Apple account and includes:
 
 * Flags, Emergent marks, and muted alerts on tasks
+* Which lists you have marked Shared List, and when you last changed each task in them (not what you changed), so your other devices don't notify you about your own changes
+* Tags — the tags you make (their names, icons, colors, and order), changes you make to the default tags, which tags are switched on, and which tags each task has
 * Per-task snooze settings, snooze history, and location alerts
 * Whether a task has an alarm
 * Calendar events a task has written for itself through Add to Calendar
